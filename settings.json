@@ -1,0 +1,51 @@
+{
+  "gemini_api_key": "AIzaSyAAJVCrQ65ZHNsNGOVwzN0UGsC6C1rrYmE",
+  "selected_model": "gemini-2.5-flash",
+  "models": [
+    {
+      "id": "gemini-2.5-flash",
+      "name": "Gemini 2.5 Flash",
+      "description": "Best balance of speed and quality (recommended)"
+    },
+    {
+      "id": "gemini-2.5-pro",
+      "name": "Gemini 2.5 Pro",
+      "description": "Most capable model for complex reasoning"
+    },
+    {
+      "id": "gemini-2.0-flash",
+      "name": "Gemini 2.0 Flash",
+      "description": "Fast and efficient for everyday tasks"
+    },
+    {
+      "id": "gemini-2.0-flash-lite",
+      "name": "Gemini 2.0 Flash Lite",
+      "description": "Lightest and fastest model"
+    },
+    {
+      "id": "gemini-2.5-flash-lite",
+      "name": "Gemini 2.5 Flash Lite",
+      "description": "Compact, high-speed variant of 2.5"
+    },
+    {
+      "id": "gemini-3-flash-preview",
+      "name": "Gemini 3 Flash (Preview)",
+      "description": "Next-gen flash model, preview access"
+    },
+    {
+      "id": "gemini-3-pro-preview",
+      "name": "Gemini 3 Pro (Preview)",
+      "description": "Next-gen pro model, preview access"
+    },
+    {
+      "id": "gemini-3.1-flash-lite",
+      "name": "Gemini 3.1 Flash Lite",
+      "description": "Lightweight variant of Gemini 3.1"
+    },
+    {
+      "id": "gemini-3.1-pro-preview",
+      "name": "Gemini 3.1 Pro (Preview)",
+      "description": "Most advanced Gemini model (preview)"
+    }
+  ]
+}
